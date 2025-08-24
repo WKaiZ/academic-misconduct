@@ -55,6 +55,20 @@ To use the scripts, you will need the following:
 
 ## Instructions
 
+### Step 0: Install Perl
+
+- The MOSS script (`moss.pl`) requires Perl to run.
+- Check if Perl is installed on your system by running:
+
+```bash
+perl -v
+```
+
+- If Perl is not installed:
+  - macOS: Install via Homebrew: `brew install perl`
+  - Ubuntu/Linux: Install via APT: `sudo apt-get install perl`
+  - Windows: Install Strawberry Perl from [http://strawberryperl.com/](http://strawberryperl.com/)
+
 ### Step 1: Obtain MOSS Script
 
 1. Visit the [MOSS website](https://theory.stanford.edu/~aiken/moss/) and follow the instructions to request access.
