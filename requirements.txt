@@ -1,0 +1,13 @@
+# requirements.txt
+#
+# This file lists the Python packages required to run the academic misconduct
+# detection scripts. Install them using:
+#
+#     pip install -r requirements.txt
+#
+# Packages:
+# - nbformat>=5.0.0 : Used to read and manipulate Jupyter notebooks (.ipynb files)
+# - nbconvert>=7.0.0 : Used to convert Jupyter notebooks into Python scripts (.py files)
+
+nbformat>=5.0.0
+nbconvert>=7.0.0
