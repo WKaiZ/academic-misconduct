@@ -49,7 +49,7 @@ To use the scripts, you will need the following:
    - It is recommended that a Chinese-speaking staff member review these flagged submissions to assess whether the comments appear machine-generated.
 
 3. **Assignment Choices**
-   - In my opinion, it’s most worthwhile to check projects, as they typically require more original thought and creativity compared to simpler assignments like homework. However, you may still choose to run checks on other types of assignments if desired.
+   - In my opinion, it’s most worthwhile to check projects, as they typically require more original thought and creativity compared to simpler assignments like homeworks and labs. However, you may still choose to run checks on other types of assignments if desired.
 
 ---
 
@@ -135,3 +135,15 @@ This file lists any submissions containing Chinese comments, along with the extr
 
 - If you have submissions from GitHub or previous semesters, place them in the same student submissions folder before running the scripts.
 - These will also be processed and included in the MOSS similarity check.
+
+---
+
+### Feedback & Contributions
+
+We welcome feedback, bug reports, and feature suggestions!
+
+- If you encounter any issues while using the scripts, please **create an issue** in this repository: [GitHub Issues](https://github.com/WKaiZ/academic-misconduct/issues).
+- If you have ideas for new features or improvements, you can also submit them as a GitHub issue.
+- Contributions via pull requests are welcome, but please open an issue first to discuss major changes.
+
+Your input helps improve the tools for everyone.
